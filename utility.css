@@ -1,0 +1,25 @@
+.border{
+    border: 2px solid rgb(145, 188, 182);
+    margin: 5px;
+}
+
+.flex{
+    display: flex;
+}
+
+.justify-content{
+    justify-content: center;
+}
+
+.items-center{
+    align-items: center;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.img{
+    height: 32px;
+    width: 32px;
+}

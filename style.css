@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* background-color: black;
+    color: azure; */
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.navbar nav {
+  height: 20vh;
+  width: 100vw;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.logospace {
+  gap: 20px;
+}
+
+.logo {
+  padding: 10px;
+}
+
+.logo img {
+  height: 46px;
+  width: 46px;
+}
+
+.home {
+  background-color: rgb(222, 190, 190);
+  padding: 10px;
+  border-radius: 50%;
+  height: 48px;
+  width: 48px;
+}
+
+.navbar nav .search-bar {
+  gap: 20px;
+  position: relative;
+  height: 50px;
+  width: 450px;
+  border-radius: 30px;
+  border: 2px solid gray;
+}
+
+.search-icon {
+  position: fixed;
+  left: 265px;
+}
+
+.search-bar input {
+    border: none;
+  padding-left: 15px;
+  text-align: center;
+  font-size: larger;
+  font-weight: bold;
+  font-family: inherit;
+}
+
+.nav-links {
+  gap: 30px;
+  font-size: medium;
+  font-weight: bolder;
+}
+
+nav ul li,
+a {
+  color: black;
+  list-style: none;
+  text-decoration: none;
+}
+
+.left {
+  width: 25vw;
+}
+
+.right {
+  width: 75vw;
+}

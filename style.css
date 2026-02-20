@@ -42,24 +42,28 @@ body {
 .navbar nav .search-bar {
   gap: 20px;
   position: relative;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
   height: 50px;
   width: 450px;
   border-radius: 30px;
   border: 2px solid gray;
 }
-
+/* 
 .search-icon {
-  position: fixed;
-  left: 265px;
-}
+  
+} */
 
 .search-bar input {
-    border: none;
-  padding-left: 15px;
+  border: none;
   text-align: center;
   font-size: larger;
   font-weight: bold;
   font-family: inherit;
+  width: 60%;
+  position: relative;
+  right: 30px;
 }
 
 .nav-links {
@@ -81,4 +85,28 @@ a {
 
 .right {
   width: 75vw;
+}
+
+
+.nav-links li a{
+  background-color: #000000;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 30px;
+
+}
+
+.login a{
+  background-color: #000000;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 30px;
+}
+
+/* responsive */
+
+@media screen {
+  
 }
